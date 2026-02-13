@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Jasmita Jyoti — Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Use a small script for interactivity -->
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">Jasmita Jyoti</a>
+        <nav class="nav" id="nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </header>
+
+    <!-- Hero section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Hi, I'm <span class="accent">Jasmita Jyoti</span></h1>
+          <p class="lead">Cse - AI and Data Science student at NIT PATNA. Passionate about programming and building practical solutions with Python and C.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#contact">Contact Me</a>
+            <a class="btn ghost" href="https://github.com/jasmitajyoti06/GIT" target="_blank" rel="noopener">View GitHub</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <!-- A simple info card with key details -->
+          <div class="info-card">
+            <h3>Quick Info</h3>
+            <ul>
+              <li><strong>College:</strong> NIT PATNA</li>
+              <li><strong>Roll No:</strong> 2513030</li>
+              <li><strong>Branch:</strong> Cse - AI and Data Science</li>
+              <li><strong>Email:</strong> <a href="mailto:jasmitajyoti06@gmail.com">jasmitajyoti06@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm a student at NIT PATNA studying Cse - AI and Data Science. I enjoy solving problems with code, learning new algorithms, and working on small projects to sharpen my skills. I have experience with C programming and Python.
+            </p>
+            <p>
+              Currently exploring machine learning fundamentals and practical data-driven solutions.
+            </p>
+          </div>
+          <div class="about-card">
+            <!-- Visual card for personality / short bio -->
+            <div class="bio-card">
+              <div class="avatar" aria-hidden="true">JJ</div>
+              <h3>Jasmita Jyoti</h3>
+              <p>Student • Cse - AI & Data Science</p>
+              <a class="btn small" href="https://github.com/jasmitajyoti06/GIT" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills section -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="muted">A concise list of technical skills and languages.</p>
+        <div class="skills-grid">
+          <!-- Each skill is a card for hover effects and responsiveness -->
+          <div class="skill-card">C Programming</div>
+          <div class="skill-card">Python</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="muted">Feel free to send a message or email me directly.</p>
+        <div class="contact-grid">
+          <form id="contactForm" class="contact-form">
+            <!-- Simple contact form (demo only) -->
+            <label>
+              Your Name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Your Email
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send Message</button>
+            <div id="formMessage" class="form-message" aria-live="polite"></div>
+          </form>
+
+          <div class="contact-info">
+            <div class="card">
+              <h3>Email</h3>
+              <p><a href="mailto:jasmitajyoti06@gmail.com">jasmitajyoti06@gmail.com</a></p>
+            </div>
+            <div class="card">
+              <h3>GitHub</h3>
+              <p><a href="https://github.com/jasmitajyoti06/GIT" target="_blank" rel="noopener">github.com/jasmitajyoti06</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Jasmita Jyoti — Built with HTML, CSS & JavaScript</p>
+        <p><a href="https://github.com/jasmitajyoti06/GIT" target="_blank" rel="noopener">GitHub</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
